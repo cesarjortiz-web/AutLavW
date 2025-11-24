@@ -1,0 +1,147 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+.portal {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+h1, h2 {
+    color: #007bff;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 10px;
+}
+
+form label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+form input[type="text"], 
+form input[type="tel"],
+form input[type="datetime-local"],
+form select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; 
+}
+
+form button {
+    background-color: #28a745;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+form button:hover {
+    background-color: #218838;
+}
+
+#reservas-pendientes {
+    list-style: none;
+    padding: 0;
+}
+
+#reservas-pendientes li {
+    background-color: #e9ecef;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.3s;
+}
+
+.boton-gestion {
+    background-color: #ffc107;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.modal-simulado {
+    background-color: #fff3cd;
+    border: 1px solid #ffeeba;
+    padding: 15px;
+    border-radius: 4px;
+    margin-top: 20px;
+}
+
+.mensaje-oculto {
+    display: none;
+    background-color: #d4edda;
+    color: #155724;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 5px;
+    border: 1px solid #c3e6cb;
+}
+
+/* Colores de estado */
+.estado-pendiente {
+    border-left: 5px solid #ffc107;
+}
+
+.estado-en-curso {
+    border-left: 5px solid #007bff;
+}
+
+.estado-pago-pendiente {
+    border-left: 5px solid #dc3545;
+}
+
+.estado-completado {
+    opacity: 0.6;
+    border-left: 5px solid #28a745;
+}
+
+/* --- ESTILOS PARA FOTOS (Optimización de UX) --- */
+
+.perfil-lavador {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 10px;
+    margin-top: 10px;
+    border: 1px dashed #007bff;
+    border-radius: 4px;
+    background-color: #eaf6ff;
+}
+
+.foto-lavador-reserva {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #007bff;
+}
+
+.info-lavador-detalle {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: bold;
+}
+
+.foto-gestion {
+    width: 30px;
+    height: 30px;
+    object-fit: cover;
+    border-radius: 50%;
+}

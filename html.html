@@ -1,0 +1,74 @@
+<AutLavW html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App Autolavado - Gestión de Servicios (Final)</title>
+    <link rel="stylesheet" href="ccs.css">
+    
+    <style>
+        .header-image {
+            width: 75%; /* Ajusta el ancho al 100% del contenedor */
+            max-height: 250px; /* Limita la altura para que no sea muy grande */
+            object-fit: cover; /* Asegura que la imagen cubra el área sin distorsionarse */
+            margin-bottom: 20px;
+            border-radius: 8px; /* Opcional: bordes redondeados */
+        }
+    </style>
+</head>
+<body>
+
+    <img src="car-wash-autolavado.png" alt="Servicio de autolavado de autos" class="header-image">
+    
+    <h1> Autolavado Williams - Portal de Servicios</h1>
+
+    <section id="vista-cliente" class="portal">
+        <h2>🗓️ Reserva tu Lavado</h2>
+        <form id="formulario-reserva">
+            <label for="cliente-nombre">Nombre Completo:</label>
+            <input type="text" id="cliente-nombre" required><br>
+
+            <label for="cliente-telefono">Teléfono:</label>
+            <input type="tel" id="cliente-telefono" required><br>
+
+            <label for="vehiculo-modelo">Modelo del Vehículo:</label>
+            <input type="text" id="vehiculo-modelo" required><br>
+
+            <label for="vehiculo-patente">Patente/Matrícula:</label>
+            <input type="text" id="vehiculo-patente" required><br>
+
+            <label for="hora-atencion">Hora de Atención Deseada:</label>
+            <input type="datetime-local" id="hora-atencion" required><br>
+
+            <label for="lavador-seleccionado">Seleccionar Lavador:</label>
+            <select id="lavador-seleccionado" required>
+                <option value="" disabled selected>Elige un lavador</option>
+            </select><br>
+
+            <div id="info-lavador-seleccionado">
+                </div>
+            
+            <button type="submit">Confirmar Reserva</button>
+        </form>
+        <p id="mensaje-cliente" class="mensaje-oculto"></p>
+    </section>
+
+    <hr>
+
+    <section id="vista-admin" class="portal">
+        <h2>🛠️ Panel de Gestión de Servicios</h2>
+        <div id="lista-reservas">
+            <h3>Reservas y Servicios:</h3>
+            <ul id="reservas-pendientes">
+                <li>Cargando reservas...</li>
+            </ul>
+        </div>
+    </section>
+
+    <div id="detalle-gestion" class="modal-simulado">
+        <p>Selecciona una reserva para gestionar.</p>
+    </div>
+
+    <script src="java.js"></script>
+</body>
+</html>
